@@ -1,0 +1,71 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>موقعي الشخصي</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Jost&display=swap" rel="stylesheet">
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+  <link rel="stylesheet" href="script.js">
+</head>
+<body>
+
+  <!-- زر الوضع الفاتح/الداكن -->
+  <div class="toggle-mode">
+    <button id="toggleMode">تبديل الوضع</button>
+  </div>
+
+  <!-- رأس الصفحة -->
+  <header>
+    <div class="logo">اسمي</div>
+    <nav>
+      <ul id="menu">
+        <li><a href="#home">الرئيسية</a></li>
+        <li><a href="#about">عني</a></li>
+        <li><a href="#projects">مشاريعي</a></li>
+        <li><a href="#contact">اتصل بي</a></li>
+      </ul>
+      <button id="toggleMenu">☰</button>
+    </nav>
+  </header>
+
+  <!-- القسم الرئيسي -->
+  <section id="home">
+    <h1>مرحبًا بكم في موقعي الشخصي</h1>
+    <p>هنا أشارك مشاريعي ومهاراتي</p>
+  </section>
+
+  <!-- عني -->
+  <section id="about">
+    <h2>من أنا؟</h2>
+    <p>طالب في تخصص ... ولدي شغف بالتصميم والبرمجة</p>
+  </section>
+
+  <!-- مشاريعي -->
+  <section id="projects">
+    <h2>مشاريعي</h2>
+    <div class="project-gallery">
+      <img src="img/project1.jpg" alt="مشروع 1">
+      <img src="img/project2.jpg" alt="مشروع 2">
+    </div>
+  </section>
+
+  <!-- اتصل بي -->
+  <section id="contact">
+    <h2>تواصل معي</h2>
+    <form>
+      <input type="text" placeholder="اسمك">
+      <input type="email" placeholder="بريدك">
+      <textarea placeholder="رسالتك"></textarea>
+      <button type="submit">إرسال</button>
+    </form>
+  </section>
+
+  <!-- زر العودة للأعلى -->
+  <button id="scrollTopBtn">🔝</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
